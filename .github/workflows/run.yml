@@ -33,10 +33,10 @@ jobs:
 
       - name: get latest version and build
         run: |
-          RAW=$(curl -fsSL --retry 3 URL | tr -d '[:space:]')
+          RAW=$(curl -fsSL --retry 3 https://raw.githubusercontent.com/debuerreotype/docker-debian-artifacts/refs/heads/dist-amd64/trixie/slim/rootfs.debian_version | tr -d '[:space:]')
           [[ "$RAW" =~ ^[0-9]+(\.[0-9]+){0,2}$ ]] || { echo "not numeric: $RAW" >&2; exit 1; }
           IFS=. read -r a b c <<< "$RAW"
-          echo "LATEST_VERSION=${a}.${b:-0}.${c:-0}" >> "${GITHUB_ENV}"
+          echo "LATEST_VERSION=$((10#$a)).$((10#${b:-0})).$((10#${c:-0}))" >> "${GITHUB_ENV}"
 
       - name: check if updated is needed
         uses: 11notes/actions/update@v1 # v1
