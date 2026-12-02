@@ -3,8 +3,8 @@
   "name": "debian",
   "root": "/",
   "semver": {
-    "version": "13.4.0",
-    "stable": "13.8"
+    "version": "13.8.0",
+    "stable": "13.3"
   },
   "readme": {
     "description": "run Debian rootless",
