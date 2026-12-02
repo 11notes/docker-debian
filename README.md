@@ -76,10 +76,6 @@ These are the main tags for the image. There is also a tag for each commit and i
 
 * [13.8.0](https://hub.docker.com/r/11notes/debian/tags?name=13.8.0)
 * [stable](https://hub.docker.com/r/11notes/debian/tags?name=stable)
-* [13.8.0-unraid](https://hub.docker.com/r/11notes/debian/tags?name=13.8.0-unraid)
-* [stable-unraid](https://hub.docker.com/r/11notes/debian/tags?name=stable-unraid)
-* [13.8.0-nobody](https://hub.docker.com/r/11notes/debian/tags?name=13.8.0-nobody)
-* [stable-nobody](https://hub.docker.com/r/11notes/debian/tags?name=stable-nobody)
 
 ### There is no latest tag, what am I supposed to do about updates?
 It is my opinion that the ```:latest``` tag is a bad habbit and should not be used at all. Many developers introduce **breaking changes** in new releases. This would messed up everything for people who use ```:latest```. If you don’t want to change the tag to the latest [semver](https://semver.org/), simply use the short versions of [semver](https://semver.org/). Instead of using ```:13.8.0``` you can use ```:13``` or ```:13.8```. Since on each new version these tags are updated to the latest version of the software, using them is identical to using ```:latest``` but at least fixed to a major or minor version. Which in theory should not introduce breaking changes.
@@ -92,12 +88,6 @@ docker pull 11notes/debian:13.8.0
 docker pull ghcr.io/11notes/debian:13.8.0
 docker pull quay.io/11notes/debian:13.8.0
 ```
-
-# UNRAID VERSION 🟠
-This image supports unraid by default. Simply add **-unraid** to any tag and the image will run as 99:100 instead of 1000:1000.
-
-# NOBODY VERSION 👻
-This image supports nobody by default. Simply add **-nobody** to any tag and the image will run as 65534:65534 instead of 1000:1000.
 
 # SOURCE 💾
 * [11notes/debian](https://github.com/11notes/docker-debian)
@@ -120,4 +110,4 @@ This image supports nobody by default. Simply add **-nobody** to any tag and the
 # ElevenNotes™️
 This image is provided to you at your own risk. Always make backups before updating an image to a different version. Check the [releases](https://github.com/11notes/docker-debian/releases) for breaking changes. If you have any problems with using this image simply raise an [issue](https://github.com/11notes/docker-debian/issues), thanks. If you have a question or inputs please create a new [discussion](https://github.com/11notes/docker-debian/discussions) instead of an issue. You can find all my other repositories on [github](https://github.com/11notes?tab=repositories).
 
-*created 25.11.2026, 06:03:33 (CET)*
+*created 02.12.2026, 11:22:45 (CET)*
