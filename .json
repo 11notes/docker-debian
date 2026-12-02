@@ -4,7 +4,7 @@
   "root": "/",
   "semver": {
     "version": "13.4.0",
-    "stable": "13.3"
+    "stable": "13.8"
   },
   "readme": {
     "description": "run Debian rootless",
